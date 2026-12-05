@@ -17,16 +17,6 @@
 - 🤖 Quan tâm đến **AI-assisted development** và chạy model AI local (Qwen-Image, Ollama).
 - 🗣️ Giao tiếp: Tiếng Việt, English (technical).
 
-## 🚀 Mình đang làm
-
-| Dự án | Mô tả | Stack |
-|---|---|---|
-| **eBay Manager** | Nền tảng quản lý nhiều tài khoản eBay seller (100+ account): đơn hàng, tin nhắn, hoàn tiền/return, đăng bài hẹn giờ, listing hàng loạt, dashboard số liệu | Laravel, MySQL, Redis, Docker, Blade/Alpine.js |
-| **Egead System** | Công cụ nội bộ: Mail Management (IMAP/SMTP), Task Management (Kanban, realtime chat) | Laravel, Inertia.js, React, TypeScript, Reverb |
-| **FlatForm** | SaaS thương mại điện tử kiến trúc microservices | Next.js, PostgreSQL, MongoDB, Docker |
-| **Tool Social** | Ứng dụng desktop tự động hóa mạng xã hội (Facebook, TikTok) | Python, Playwright, Tkinter |
-| **Mockup Studio** | API tạo mockup sản phẩm bằng model ảnh chạy local | Qwen-Image, Python |
-
 ## 🛠️ Tech stack
 
 **Backend**
