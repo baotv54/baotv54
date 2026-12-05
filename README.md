@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35901544/README.md)
 <h1 align="center">Xin chào, mình là Bảo 👋</h1>
 
 <p align="center">
